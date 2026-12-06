@@ -47,6 +47,7 @@ A curated list of awesome research papers, datasets and software projects devote
 
 - [Learning from "Big Code"](http://learnbigcode.github.io) - Techniques, challenges, tools, datasets on "Big Code".
 - [A Survey of Machine Learning for Big Code and Naturalness](https://ml4code.github.io/) - Survey and literature review on Machine Learning on Source Code.
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free MCP server for searching cs.SE and cs.LG source code modeling preprints on arXiv.
 
 ## Conferences
 
